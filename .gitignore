@@ -1,0 +1,5 @@
+BrowserProfile/
+tailremote-main/tailrtc/.deps/
+*.user
+*.suo
+.vs/
